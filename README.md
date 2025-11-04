@@ -1,7 +1,7 @@
 # SciSciNet Analysis Chatbot
 
 A multi-agent LLM framework for analyzing and visualizing SciSciNet data using LangGraph and Vega-Lite.
-
+Demo: https://youtu.be/CWR5U11io48
 ## Project Overview
 
 This project implements a web-based chatbot that uses multiple AI agents to:
